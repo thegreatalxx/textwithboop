@@ -1,0 +1,9 @@
+{
+  "name": "youtube-script-writer",
+  "displayName": "YouTube Script Writer",
+  "description": "Write tight, retention-focused YouTube scripts from topics or outlines",
+  "category": "productivity",
+  "tags": ["content", "video", "youtube", "writing"],
+  "author": "boop-tools",
+  "version": "1.0.0"
+}

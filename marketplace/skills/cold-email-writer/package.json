@@ -1,0 +1,9 @@
+{
+  "name": "cold-email-writer",
+  "displayName": "Cold Email Writer",
+  "description": "Write high-converting cold emails that get responses",
+  "category": "productivity",
+  "tags": ["email", "sales", "writing", " outreach"],
+  "author": "boop-tools",
+  "version": "1.0.0"
+}

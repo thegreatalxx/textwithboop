@@ -1,0 +1,44 @@
+version: "3.8"
+
+services:
+  server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3456:3456"
+    volumes:
+      - ~/.claude:/home/node/.claude:ro
+    env_file:
+      - .env.local
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:3456/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  debug:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5173:5173"
+    volumes:
+      - ~/.claude:/home/node/.claude:ro
+    env_file:
+      - .env.local
+    depends_on:
+      - server
+    restart: unless-stopped
+    command: ["npm", "run", "dev:debug"]
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    profiles:
+      - tunnel
+    command: tunnel --url http://server:3456
+    depends_on:
+      - server
+    restart: unless-stopped

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "youtube-script-writer": {
+      "source": "local",
+      "sourceType": "local",
+      "displayName": "YouTube Script Writer",
+      "description": "Write tight, retention-focused YouTube scripts",
+      "category": "productivity",
+      "tags": ["content", "video", "youtube", "writing"],
+      "author": "boop-tools",
+      "version": "1.0.0",
+      "downloads": 1247,
+      "stars": 89
+    },
+    "cold-email-writer": {
+      "source": "local",
+      "sourceType": "local",
+      "displayName": "Cold Email Writer",
+      "description": "Write high-converting cold emails",
+      "category": "productivity",
+      "tags": ["email", "sales", "writing", "outreach"],
+      "author": "boop-tools",
+      "version": "1.0.0",
+      "downloads": 892,
+      "stars": 67
+    },
+    "trip-planner": {
+      "source": "local",
+      "sourceType": "local",
+      "displayName": "AI Trip Planner",
+      "description": "Plan trips with itineraries and budgets",
+      "category": "productivity",
+      "tags": ["travel", "planning", "itinerary"],
+      "author": "boop-tools",
+      "version": "1.0.0",
+      "downloads": 654,
+      "stars": 45
+    }
+  }
+}

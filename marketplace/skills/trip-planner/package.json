@@ -1,0 +1,9 @@
+{
+  "name": "trip-planner",
+  "displayName": "AI Trip Planner",
+  "description": "Plan trips with itineraries, budgets, and local recommendations",
+  "category": "productivity",
+  "tags": ["travel", "planning", "itinerary"],
+  "author": "boop-tools",
+  "version": "1.0.0"
+}
